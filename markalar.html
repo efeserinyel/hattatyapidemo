@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Markalar | Hattat Yapı & Mimarlık</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="markalar" data-hero="light">
+
+<section class="page-hero"><div class="container">
+  <p class="crumbs"><a href="index.html">Anasayfa</a> / Markalar</p>
+  <span class="eyebrow">Ürün Markaları</span>
+  <h1 class="h-xl">Çalıştığımız <em class="serif">markalar</em></h1>
+  <p class="lead">Geniş tedarikçi ağımız, üretici ve distribütör iş birliklerimiz sayesinde farklı ürün gruplarında rekabetçi fiyat avantajları ve alternatif çözümler sunuyoruz.</p>
+</div></section>
+
+<section class="section" style="padding-top:30px"><div class="container">
+  <div class="brand-grid" id="brands"></div>
+  <p class="muted" style="margin-top:22px;font-size:14px">* Önizlemede markalar yazıyla gösterilmektedir; WordPress kurulumunda resmi logo görselleri kullanılacaktır.</p>
+</div></section>
+
+<section class="section bg-paper"><div class="container split">
+  <div class="reveal"><span class="eyebrow">E-Katalog</span><h2 class="h-md" style="margin-top:18px">Ürün gruplarını katalog üzerinden inceleyin</h2></div>
+  <div class="reveal d1"><p class="muted" style="margin-bottom:26px">Mermer ve seramikten vitrifiyeye, elektrik ve aydınlatmadan mimari yapı elemanlarına kadar tüm ürün gruplarımızı e-katalogda bulabilirsiniz.</p>
+    <a class="btn" href="e-katalog.html">E-Kataloğa Git</a></div>
+</div></section>
+
+<div id="cta"></div>
+<script src="assets/js/data.js"></script>
+<script>window.renderPage = () => {
+  document.getElementById("brands").innerHTML = BRANDS.map(brandHTML).join("") + '<div class="brand add">+ Yeni marka<br>eklenecek</div>';
+  document.getElementById("cta").outerHTML = ctaHTML();
+};</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

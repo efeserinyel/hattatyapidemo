@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Katalog | Hattat Yapı & Mimarlık</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="katalog" data-hero="light">
+
+<section class="page-hero"><div class="container">
+  <p class="crumbs"><a href="index.html">Anasayfa</a> / E-Katalog</p>
+  <span class="eyebrow">Ürün Kataloğu</span>
+  <h1 class="h-xl">E-<em class="serif">Katalog</em></h1>
+  <p class="lead">Tedarik hizmetlerimiz kapsamındaki ürün gruplarını inceleyin, katalogları indirin.</p>
+</div></section>
+
+<section class="section" style="padding-top:30px"><div class="container">
+  <div class="grid g-4" id="cats"></div>
+</div></section>
+
+<div id="cta"></div>
+<script src="assets/js/data.js"></script>
+<script>window.renderPage = () => {
+  document.getElementById("cats").innerHTML = SERVICES.tedarik.items.map((it, i) => `
+    <div class="cat-card reveal d${i % 4}">
+      <div class="cover"><img src="assets/img/${it.img}.jpg" alt="${it.t}" loading="lazy"><div class="lbl"><small>Katalog ${pad(i + 1)}</small><h3>${it.t}</h3></div></div>
+      <div class="bd"><span class="todo">PDF eklenecek</span><a class="link-arrow" href="hizmet-detay.html?k=tedarik&s=${i + 1}">Ürünler</a></div>
+    </div>`).join("");
+  document.getElementById("cta").outerHTML = ctaHTML();
+};</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
