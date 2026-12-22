@@ -29,14 +29,14 @@
 <section class="section">
   <div class="container about2">
     <div class="ab-media reveal">
-      <div class="img-frame a1"><img src="assets/img/salon-3.jpg" alt="Salon yenileme uygulaması" loading="lazy"></div>
-      <div class="img-frame a2"><img src="assets/img/bina-pekdemir.jpg" alt="Pekdemir İnşaat konut projesi" loading="lazy"></div>
+      <div class="img-frame a1"><img src="assets/img/rev-tv-unitesi.jpg" alt="Ahşap TV ünitesi uygulaması" style="object-position:42% 50%" loading="lazy"></div>
+      <div class="img-frame a2"><img src="assets/img/rev-kahve-kosesi.jpg" alt="Kahve köşesi ve mutfak uygulaması" style="object-position:40% 50%" loading="lazy"></div>
       <div class="ab-stamp"><b>10+</b><span>yıllık<br>deneyim</span></div>
     </div>
     <div class="reveal d1">
       <span class="eyebrow" style="color:var(--accent)">Biz Kimiz</span>
       <h2 class="h-lg" style="margin:20px 0 26px">Planlamadan teslimata <em class="serif">tek çatı altında</em></h2>
-      <p class="lead" style="margin-bottom:18px">Hattat Yapı & Mimarlık; Pekdemir İnşaat iştiraki olarak, 10 yılı aşkın sektör deneyimiyle taahhüt, tadilat ve renovasyon ile yapı malzemeleri tedariki alanlarında entegre hizmet sunmaktadır.</p>
+      <p class="lead" style="margin-bottom:18px">Hattat Yapı & Mimarlık; Pekdemir İnşaat iştiraki olarak, 10 yılı aşkın sektör deneyimiyle taahhüt, tadilat ve renovasyon hizmetlerinin yanı sıra yapı malzemeleri tedariki ve Ege Door Orman Ürünleri distribütörlüğü alanlarında entegre çözümler sunmaktadır.</p>
       <p class="muted">Güçlü iş ortaklıkları, geniş tedarik ağı ve uzman kadrosuyla projelerin planlama, uygulama ve malzeme temini süreçlerini bütüncül bir yaklaşımla yönetmektedir.</p>
       <ul class="ab-list" id="abList"></ul>
       <a class="btn" href="kurumsal.html">Hakkımızda</a>
@@ -100,7 +100,7 @@
   <div class="txt bg-sand">
     <span class="eyebrow" style="color:var(--accent)">Kurumsal Güç</span>
     <h2 class="h-md">Pekdemir İnşaat'ın kurumsal birikiminden ve sektörel tecrübesinden aldığımız güçle</h2>
-    <p class="muted">Tüm iş süreçlerinde güven, şeffaflık ve profesyonellik ilkelerini benimsiyor; proje başlangıcından teslim aşamasına kadar her detayı titizlikle ele alıyoruz.</p>
+    <p class="muted">Güven, şeffaflık ve profesyonellik ilkeleri doğrultusunda, proje başlangıcından teslim aşamasına kadar tüm süreçleri titizlikle yönetiyoruz. Ege Door Orman Ürünleri distribütörlüğümüzle sektördeki tedarik ağımızı güçlendiriyor, yapı ve mimarlık alanında bütüncül çözümler sunuyoruz.</p>
     <div><a class="btn" href="hizmet.html?k=taahhut">Taahhüt Projelerimiz</a></div>
   </div>
 </section>
@@ -112,11 +112,11 @@
 window.renderPage = () => {
   const arr = '<svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="currentColor"><path d="M0 5h15M11 1l4 4-4 4"/></svg>';
 
-  /* Hero panelleri — Stok videolar: Taahhüt = Pexels #29014213, Tadilat = Pexels #40807458 */
+  /* Hero panelleri — Taahhüt = stok (Pexels #29014213); Tadilat ve Tedarik = firmanın kendi videoları (Revize 1) */
   const media = {
     taahhut: ["assets/video/taahhut-stok.mp4", "assets/video/taahhut-stok.jpg"],
-    tadilat: ["assets/video/hero-stok.mp4", "assets/video/hero-stok.jpg"],
-    tedarik: ["assets/video/showroom.mp4", "assets/video/showroom.jpg"],
+    tadilat: ["assets/video/showroom.mp4", "assets/video/showroom.jpg"],
+    tedarik: ["assets/video/tedarik-mutfak.mp4", "assets/video/tedarik-mutfak.jpg"],
   };
   document.getElementById("splitHero").insertAdjacentHTML("beforeend", Object.entries(SERVICES).map(([k, s], i) => `
     <div class="sh-panel">

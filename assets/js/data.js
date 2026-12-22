@@ -62,14 +62,14 @@ const SERVICES = {
       "Her projede kalite standartlarını, iş güvenliğini, bütçe kontrolünü ve zamanında teslim prensibini ön planda tutuyoruz. Deneyimli ekiplerimiz ve güçlü tedarik ağımızla, işverenlerimizin ihtiyaçlarına uygun, sürdürülebilir ve etkin çözümler geliştiriyor; planlamadan teslimata kadar her aşamada güvenilir iş ortağınız olmayı hedefliyoruz."
     ],
     items: [
-      {t:"Kaba Yapı ve İnşaat İşleri", i:"crane", img:"taahhut-1", l:["Betonarme yapı uygulamaları","Çelik konstrüksiyon işleri","Temel ve altyapı uygulamaları","Duvar, kalıp ve beton işleri","Çatı ve cephe konstrüksiyonları"]},
+      {t:"Kaba Yapı ve İnşaat İşleri", i:"crane", img:"rev-kaba-yapi", l:["Betonarme yapı uygulamaları","Çelik konstrüksiyon işleri","Temel ve altyapı uygulamaları","Duvar, kalıp ve beton işleri","Çatı ve cephe konstrüksiyonları"]},
       {t:"Mimari Yapı Elemanları ve İnce Yapı İşleri", i:"trowel", img:"taahhut-7", l:["Alçı ve sıva uygulamaları","Boya ve dekoratif kaplamalar","Seramik ve doğal taş uygulamaları","Zemin ve duvar kaplamaları","Asma tavan ve bölme duvar sistemleri","Kapı, pencere ve doğrama işleri"]},
-      {t:"Elektrik Taahhüt İşleri", i:"bolt", img:"taahhut-6", l:["Kuvvetli akım tesisatları","Zayıf akım sistemleri","Aydınlatma sistemleri","Elektrik dağıtım panoları","Kablo taşıma ve altyapı sistemleri","Topraklama"]},
-      {t:"Mekanik Tesisat Taahhüt İşleri", i:"pipe", img:"taahhut-5", l:["Isıtma ve soğutma sistemleri","Klima ve havalandırma sistemleri","Temiz ve pis su tesisatları","Yangın söndürme tesisatları","Basınçlı hava ve gaz tesisatları","Pompa ve hidrofor sistemleri"]},
-      {t:"Endüstriyel Tesis ve Altyapı İşleri", i:"factory", img:"taahhut-4", l:["Fabrika ve üretim tesisi uygulamaları","Endüstriyel borulama","Çelik platform ve konstrüksiyon","Makine ve ekipman montajı","Saha altyapı ve drenaj sistemleri","Teknik tesis ve yardımcı işletme sistemleri"]},
-      {t:"Yangın Güvenliği ve Koruma Sistemleri", i:"flame", img:"taahhut-2", l:["Yangın algılama ve alarm sistemleri","Sprinkler tesisatları","Yangın dolapları ve hidrant sistemleri","Duman tahliye sistemleri","Acil durum yönlendirme sistemleri"]},
+      {t:"Elektrik Taahhüt İşleri", i:"bolt", img:"rev-elektrik-taahhut", l:["Kuvvetli akım tesisatları","Zayıf akım sistemleri","Aydınlatma sistemleri","Elektrik dağıtım panoları","Kablo taşıma ve altyapı sistemleri","Topraklama"]},
+      {t:"Mekanik Tesisat Taahhüt İşleri", i:"pipe", img:"rev-mekanik-tesisat", l:["Isıtma ve soğutma sistemleri","Klima ve havalandırma sistemleri","Temiz ve pis su tesisatları","Yangın söndürme tesisatları","Basınçlı hava ve gaz tesisatları","Pompa ve hidrofor sistemleri"]},
+      {t:"Endüstriyel Tesis ve Altyapı İşleri", i:"factory", img:"rev-endustriyel", l:["Fabrika ve üretim tesisi uygulamaları","Endüstriyel borulama","Çelik platform ve konstrüksiyon","Makine ve ekipman montajı","Saha altyapı ve drenaj sistemleri","Teknik tesis ve yardımcı işletme sistemleri"]},
+      {t:"Yangın Güvenliği ve Koruma Sistemleri", i:"flame", img:"rev-yangin", l:["Yangın algılama ve alarm sistemleri","Sprinkler tesisatları","Yangın dolapları ve hidrant sistemleri","Duman tahliye sistemleri","Acil durum yönlendirme sistemleri"]},
       {t:"Çevre Düzenleme ve Saha Uygulamaları", i:"tree", img:"taahhut-3", l:["Peyzaj ve çevre düzenleme","Otopark ve saha betonları","Yol ve yaya yolu uygulamaları","İstinat duvarları","Saha drenaj ve yağmur suyu sistemleri","Dış mekân aydınlatma"]},
-      {t:"Proje Yönetimi ve Anahtar Teslim Taahhüt", i:"plan", img:"bina-pekdemir", l:["Proje planlama ve organizasyon","İş programı oluşturma","Alt yüklenici koordinasyonu","Saha ve uygulama yönetimi","Maliyet ve bütçe kontrolü","Test, devreye alma ve teslim süreçleri"]},
+      {t:"Proje Yönetimi ve Anahtar Teslim Taahhüt", i:"plan", img:"rev-proje-yonetimi", l:["Proje planlama ve organizasyon","İş programı oluşturma","Alt yüklenici koordinasyonu","Saha ve uygulama yönetimi","Maliyet ve bütçe kontrolü","Test, devreye alma ve teslim süreçleri"]},
     ],
     process: [
       ["Planlama","Proje ihtiyaçlarını, kapsamını, bütçesini ve iş takvimini belirleyerek sürecin yapılandırılması."],
@@ -106,14 +106,14 @@ const SERVICES = {
     ],
     items: [
       {t:"Komple Tadilat ve Anahtar Teslim Renovasyon", i:"home", img:"salon-1", l:["Daire ve villa komple tadilat uygulamaları","Ofis ve iş yeri yenileme çalışmaları","Mağaza ve ticari alan renovasyonu","Otel, restoran ve sosyal alan yenilemeleri","Mevcut yapıların kapsamlı modernizasyonu","Anahtar teslim tadilat ve renovasyon projeleri"]},
-      {t:"Mimari ve İç Mekân Yenileme", i:"sofa", img:"salon-2", l:["İç mekân tasarım ve konsept geliştirme","Salon, yatak odası ve yaşam alanı yenilemeleri","Mutfak tasarım ve renovasyon uygulamaları","Banyo ve ıslak hacim yenilemeleri","Antre, koridor ve ortak alan düzenlemeleri","Mekânsal bölme ve kullanım alanı düzenlemeleri"]},
-      {t:"Mekanik, Elektrik ve Altyapı Uygulamaları", i:"plug", img:"kahve-1", l:["Elektrik ve su tesisatı yenileme","Aydınlatma tasarımı ve LED sistemleri","Anahtar, priz ve elektrik panosu değişimleri","Akıllı ev ve otomasyon sistemleri","Temiz ve pis su tesisatı uygulamaları","Isıtma, soğutma ve havalandırma sistemleri","Klima ve yerden ısıtma uygulamaları","Sıhhi tesisat ve armatür değişimleri","Su yalıtımı ve nem izolasyonu","Gider ve drenaj sistemleri"]},
-      {t:"Zemin Kaplama Sistemleri", i:"floor", img:"salon-4", l:["Seramik ve porselen kaplama uygulamaları","Doğal taş ve mermer kaplamalar","Parke, laminat ve vinil zemin uygulamaları"]},
-      {t:"Tavan Uygulamaları", i:"ceiling", img:"salon-5", l:["Duvar paneli ve dekoratif kaplamalar","Alçı, sıva ve boya uygulamaları","Asma tavan ve gizli aydınlatma sistemleri","Kartonpiyer ve dekoratif tavan uygulamaları"]},
-      {t:"Mutfak ve Banyo: Mobilya, Vitrifiye ve Armatür", i:"faucet", img:"mutfak-2", l:["Mutfak dolabı ve tezgâh yenileme","Banyo dolabı ve lavabo üniteleri","Duş alanı ve duşakabin uygulamaları","Vitrifiye ve armatür değişimleri","Özel ölçü mobilya ve depolama çözümleri"]},
+      {t:"Mimari ve İç Mekân Yenileme", i:"sofa", img:"rev-ic-mekan", l:["İç mekân tasarım ve konsept geliştirme","Salon, yatak odası ve yaşam alanı yenilemeleri","Mutfak tasarım ve renovasyon uygulamaları","Banyo ve ıslak hacim yenilemeleri","Antre, koridor ve ortak alan düzenlemeleri","Mekânsal bölme ve kullanım alanı düzenlemeleri"]},
+      {t:"Mekanik, Elektrik ve Altyapı Uygulamaları", i:"plug", img:"rev-elektrik-altyapi", l:["Elektrik ve su tesisatı yenileme","Aydınlatma tasarımı ve LED sistemleri","Anahtar, priz ve elektrik panosu değişimleri","Akıllı ev ve otomasyon sistemleri","Temiz ve pis su tesisatı uygulamaları","Isıtma, soğutma ve havalandırma sistemleri","Klima ve yerden ısıtma uygulamaları","Sıhhi tesisat ve armatür değişimleri","Su yalıtımı ve nem izolasyonu","Gider ve drenaj sistemleri"]},
+      {t:"Zemin Kaplama Sistemleri", i:"floor", img:"rev-zemin", l:["Seramik ve porselen kaplama uygulamaları","Doğal taş ve mermer kaplamalar","Parke, laminat ve vinil zemin uygulamaları"]},
+      {t:"Tavan Uygulamaları", i:"ceiling", img:"rev-tavan", l:["Duvar paneli ve dekoratif kaplamalar","Alçı, sıva ve boya uygulamaları","Asma tavan ve gizli aydınlatma sistemleri","Kartonpiyer ve dekoratif tavan uygulamaları"]},
+      {t:"Mutfak ve Banyo: Mobilya, Vitrifiye ve Armatür", i:"faucet", img:"rev-mutfak-banyo", l:["Mutfak dolabı ve tezgâh yenileme","Banyo dolabı ve lavabo üniteleri","Duş alanı ve duşakabin uygulamaları","Vitrifiye ve armatür değişimleri","Özel ölçü mobilya ve depolama çözümleri"]},
       {t:"Kapı, Pencere ve Mimari Yapı Elemanı Yenilemeleri", i:"door", img:"lake-1", l:["İç kapı ve giriş kapısı değişimleri","PVC ve alüminyum doğrama uygulamaları","Pencere ve cam sistemleri yenileme","Mutfak ve banyo mobilyaları","Gardırop, vestiyer ve portmanto uygulamaları","Özel tasarım sabit mobilya imalatları","Ahşap, lake ve dekoratif yüzey uygulamaları"]},
       {t:"Cephe, Çatı ve Yapısal Yenileme", i:"roof", img:"taahhut-7", l:["Dış cephe yenileme ve kaplama","Mantolama ve ısı yalıtımı","Çatı kaplama ve izolasyon uygulamaları","Teras ve balkon renovasyonu","Su ve nem yalıtımı","Sıva, boya ve cephe onarımları","Gerekli projelendirme ve teknik değerlendirme kapsamında yapısal onarım uygulamaları"]},
-      {t:"Bakım, Onarım ve Restorasyon", i:"wrench", img:"mutfak-6", l:["Genel yapı bakım ve onarım çalışmaları","Çatlak ve yüzey hasarlarının giderilmesi","Su kaçağı ve nem kaynaklı sorunların giderilmesi","Kapı, pencere ve doğrama onarımları","Zemin ve duvar yüzeylerinin yenilenmesi","Mevcut yapı elemanlarının iyileştirilmesi","Eski yapıların mimari özellikleri korunarak yenilenmesi"]},
+      {t:"Bakım, Onarım ve Restorasyon", i:"wrench", img:"rev-bakim-onarim", l:["Genel yapı bakım ve onarım çalışmaları","Çatlak ve yüzey hasarlarının giderilmesi","Su kaçağı ve nem kaynaklı sorunların giderilmesi","Kapı, pencere ve doğrama onarımları","Zemin ve duvar yüzeylerinin yenilenmesi","Mevcut yapı elemanlarının iyileştirilmesi","Eski yapıların mimari özellikleri korunarak yenilenmesi"]},
     ],
     process: [
       ["Ücretsiz Ön Keşif",""],
@@ -150,13 +150,13 @@ const SERVICES = {
       "Amacımız; kaliteli ürünleri doğru fiyatlarla, zamanında ve güvenilir şekilde müşterilerimizle buluşturmaktır."
     ],
     items: [
-      {t:"Mermer, Doğal Taş ve Seramik Ürünleri", i:"marble", img:"mutfak-7", l:["Doğal mermer ve granit","Porselen ve seramik ürünler","Kuvars ve kompoze taşlar","Dekoratif taş kaplamalar","Tezgâh ve özel ölçü taş ürünleri"]},
-      {t:"İnşaat ve Yapı Malzemeleri", i:"brick", img:"taahhut-4", l:["Çimento ve hazır harçlar","Demir ve çelik ürünleri","Alçı, sıva ve yapı kimyasalları","Yalıtım malzemeleri","Tuğla, gazbeton ve yapı elemanları"]},
-      {t:"Banyo, Mutfak ve Vitrifiye Ürünleri", i:"bath", img:"mutfak-3", l:["Klozet ve lavabo","Batarya ve armatürler","Duş sistemleri","Küvet ve duş tekneleri","Mutfak eviyeleri ve aksesuarları"]},
-      {t:"Elektrik ve Aydınlatma Ürünleri", i:"bulb", img:"salon-6", l:["Elektrik kabloları","Anahtar ve priz grupları","Elektrik panoları ve şalt malzemeleri","LED ve dekoratif aydınlatma","Elektrik tesisat ekipmanları","Tesisat malzemeleri | Fiş, sensör, kroşe, priz çeşitleri"]},
+      {t:"Mermer, Doğal Taş ve Seramik Ürünleri", i:"marble", img:"rev-mermer", l:["Doğal mermer ve granit","Porselen ve seramik ürünler","Kuvars ve kompoze taşlar","Dekoratif taş kaplamalar","Tezgâh ve özel ölçü taş ürünleri"]},
+      {t:"İnşaat ve Yapı Malzemeleri", i:"brick", img:"rev-yapi-malzeme", l:["Çimento ve hazır harçlar","Demir ve çelik ürünleri","Alçı, sıva ve yapı kimyasalları","Yalıtım malzemeleri","Tuğla, gazbeton ve yapı elemanları"]},
+      {t:"Banyo, Mutfak ve Vitrifiye Ürünleri", i:"bath", img:"rev-vitrifiye", l:["Klozet ve lavabo","Batarya ve armatürler","Duş sistemleri","Küvet ve duş tekneleri","Mutfak eviyeleri ve aksesuarları"]},
+      {t:"Elektrik ve Aydınlatma Ürünleri", i:"bulb", img:"rev-aydinlatma", l:["Elektrik kabloları","Anahtar ve priz grupları","Elektrik panoları ve şalt malzemeleri","LED ve dekoratif aydınlatma","Elektrik tesisat ekipmanları","Tesisat malzemeleri | Fiş, sensör, kroşe, priz çeşitleri"]},
       {t:"Mekanik Tesisat ve Teknik Ekipmanlar", i:"gear", img:"lake-2", l:["Boru ve bağlantı elemanları","Vana ve pompa sistemleri","Klima ve havalandırma ekipmanları","Isıtma ve soğutma ürünleri","Mekanik tesisat malzemeleri"]},
-      {t:"Mimari Yapı Elemanları ve Dekoratif Ürünler", i:"panel", img:"salon-3", l:["İç mekân kapıları","Laminat ve parke ürünleri","Duvar panelleri","Alüminyum ve cam sistemleri","Dekoratif kaplama ürünleri"]},
-      {t:"Hırdavat, El Aletleri ve İş Güvenliği", i:"hammer", img:"taahhut-2", l:["El aletleri ve elektrikli ekipmanlar","Bağlantı elemanları","Montaj ekipmanları","İş güvenliği malzemeleri","Teknik sarf malzemeleri"]},
+      {t:"Mimari Yapı Elemanları ve Dekoratif Ürünler", i:"panel", img:"rev-mimari-eleman", l:["İç mekân kapıları","Laminat ve parke ürünleri","Duvar panelleri","Alüminyum ve cam sistemleri","Dekoratif kaplama ürünleri"]},
+      {t:"Hırdavat, El Aletleri ve İş Güvenliği", i:"hammer", img:"rev-is-guvenligi", l:["El aletleri ve elektrikli ekipmanlar","Bağlantı elemanları","Montaj ekipmanları","İş güvenliği malzemeleri","Teknik sarf malzemeleri"]},
     ],
     process: [
       ["İhtiyaç ve Talep Analizi",""],
@@ -216,7 +216,7 @@ const PROJECTS = [
 const imgSrc = (k) => k.startsWith("poster:") ? `assets/video/${k.slice(7)}.jpg` : `assets/img/${k}.jpg`;
 
 /* ---- Markalar (tadilatehli.com/urun-markalari listesi + firmadan gelecek ekler) ---- */
-const BRANDS = ["AGT","Akm Dekor","Artema","Atadoor","Çamsan","Eca","Kastamonu Entegre","Lamar Porselen","NG Kütahya Seramik","Seramiksan","Termorad","VitrA","Yıldız Entegre","Yurtbay Seramik"];
+const BRANDS = ["AGT","Akm Dekor","Artema","Atadoor","Çamsan","Eca","Ege Door Orman Ürünleri","Kastamonu Entegre","Lamar Porselen","NG Kütahya Seramik","Seramiksan","Termorad","VitrA","Yıldız Entegre","Yurtbay Seramik"];
 /* Marka logoları — ÖNİZLEME: markaların kendi sitelerinden bağlantı. WordPress'e geçerken logolar medya kütüphanesine yüklenecek.
    Logo bulunamayanlar yazı olarak gösterilir. */
 const BRAND_LOGOS = {
@@ -225,6 +225,7 @@ const BRAND_LOGOS = {
   "Artema": "https://www.artema.com.tr/medias/sys_master/images/he3/haa/66552884297758/logo.554f35dd/logo.554f35dd.png",
   "Çamsan": "https://www.camsanentegre.com/idea/rq/78/themes/selftpl_696b8a7689353/assets/uploads/logo.png",
   "Eca": "https://eca.com.tr/storage/logo/eca-kurumsal-logo-2026.svg",
+  "Ege Door Orman Ürünleri": "assets/img/marka-ege-door.png",
   "Kastamonu Entegre": "https://www.kastamonuentegre.com/uploads/2026/07/26-ke-001-logo-tam-boyut-1_op.webp",
   "Lamar Porselen": "https://lamarporselen.com/asset/img/common/logo-header.svg",
   "Seramiksan": "https://www.seramiksan.com.tr/assets/images/seramiksan-white-shine.svg",
