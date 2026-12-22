@@ -193,7 +193,7 @@ const PROJECTS = [
    cover:"mutfak-1", imgs:["mutfak-1","mutfak-2","mutfak-3","mutfak-4","mutfak-5","mutfak-6","mutfak-8","mutfak-9","mutfak-10","mutfak-11"]},
   {id:"salon-tv", name:"Salon Yenileme & TV Ünitesi", client:TBD, loc:TBD, type:"Tadilat", status:"Tamamlandı",
    scope:"Yaşam alanı yenileme ve özel tasarım TV ünitesi", works:["Ahşap kaplamalı özel tasarım TV duvarı","Gizli aydınlatmalı asma tavan","Balıksırtı parke uygulaması","Boya ve dekoratif kaplamalar"],
-   cover:"salon-3", imgs:["salon-1","salon-2","salon-3","salon-4","salon-5","salon-6"], video:"salon-tv"},
+   cover:"rev-tv-unitesi", imgs:["salon-1","salon-2","rev-tv-unitesi","salon-4","salon-5","salon-6"], video:"salon-tv"},
   {id:"kahve-kosesi", name:"Kahve Köşesi", client:TBD, loc:TBD, type:"Tadilat", status:"Tamamlandı",
    scope:"Özel ölçü kahve köşesi tasarım ve uygulaması", works:["Lake kapaklı dolaplar","Gizli LED sistemi","Cam kapaklı üst modüller","Tezgâh uygulaması"],
    cover:"kahve-1", imgs:["kahve-1","kahve-2","kahve-3","kahve-4","kahve-5","kahve-6"], video:"kahve-kosesi"},

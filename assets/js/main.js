@@ -79,8 +79,9 @@ function footer() {
     </div>
   </footer>
   <div class="fab">
-    <a class="wa" href="https://wa.me/${SITE.phoneHref.slice(1)}" target="_blank" rel="noopener" aria-label="WhatsApp">${wa.replace(/18/g, "24")}</a>
-    <a class="ph" href="tel:${SITE.phoneHref}" aria-label="Ara">${ph.replace(/18/g, "22")}</a>
+    <a class="ig" href="https://www.instagram.com/${SITE.instagram}/" target="_blank" rel="noopener" aria-label="Instagram">${ig.replace('width="18" height="18"', 'width="26" height="26"')}</a>
+    <a class="wa" href="https://wa.me/${SITE.phoneHref.slice(1)}" target="_blank" rel="noopener" aria-label="WhatsApp">${wa.replace('width="18" height="18"', 'width="28" height="28"')}</a>
+    <a class="ph" href="tel:${SITE.phoneHref}" aria-label="Ara">${ph.replace('width="18" height="18"', 'width="24" height="24"').replace('fill="none"', 'fill="currentColor"')}</a>
   </div>`);
 }
 

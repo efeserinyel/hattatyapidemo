@@ -345,11 +345,14 @@ em.serif{font-family:var(--serif);font-style:italic}
 .social a:hover{background:var(--cream);color:var(--ink)}
 
 /* Yüzen butonlar */
-.fab{position:fixed;right:22px;bottom:22px;z-index:90;display:flex;flex-direction:column;gap:10px}
-.fab a{width:54px;height:54px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.18);transition:transform .3s}
+.fab{position:fixed;right:22px;bottom:22px;z-index:90;display:flex;flex-direction:column;gap:8px}
+.fab a{width:44px;height:44px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.18);transition:transform .3s}
 .fab a:hover{transform:translateY(-3px)}
-.fab .wa{background:var(--glass);color:#fff;border:1px solid var(--glass-line);backdrop-filter:blur(14px)}
-.fab .ph{background:var(--ink);color:var(--on-ink)}
+.fab a{color:#fff}
+.fab svg{width:21px;height:21px}
+.fab .ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.fab .wa{background:#25D366}
+.fab .ph{background:#fff;color:#000}
 
 /* ---------- Animasyon ---------- */
 .reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
@@ -427,8 +430,8 @@ em.serif{font-family:var(--serif);font-style:italic}
 .split-hero:hover .sh-head{opacity:.2}
 .sh-head .eyebrow{color:rgba(255,255,255,.8);justify-content:center}
 .sh-head .eyebrow::after{content:"";width:34px;height:1px;background:currentColor}
-.sh-head h1{font-size:clamp(36px,4.4vw,72px);font-weight:300;margin-top:18px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
-.sh-head h1 em{display:block;font-size:.52em;margin-top:10px;color:rgba(255,255,255,.88)}
+.sh-head h1{font-size:clamp(30px,3.5vw,58px);font-weight:300;margin-top:18px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.sh-head h1 em{display:block}
 .sh-link{position:absolute;inset:0;z-index:4}
 
 /* Güven şeridi */
