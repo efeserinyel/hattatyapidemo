@@ -15,11 +15,10 @@ function header() {
     ["Hizmetler", "hizmet.html?k=taahhut", svcSub],
     ["Projelerimiz", "projeler.html", `<a href="projeler.html?d=tamamlandi">Tamamlanan Projeler</a><a href="projeler.html?d=devam">Devam Eden Projeler</a>`],
     ["Markalar", "markalar.html"],
-    ["E-Katalog", "e-katalog.html"],
     ["İletişim", "iletisim.html"],
   ];
   const page = document.body.dataset.page;
-  const act = { kurumsal: "Kurumsal", hizmet: "Hizmetler", detay: "Hizmetler", projeler: "Projelerimiz", proje: "Projelerimiz", markalar: "Markalar", katalog: "E-Katalog", iletisim: "İletişim" }[page];
+  const act = { kurumsal: "Kurumsal", hizmet: "Hizmetler", detay: "Hizmetler", projeler: "Projelerimiz", proje: "Projelerimiz", markalar: "Markalar", iletisim: "İletişim" }[page];
   const desk = menu.map(([t, h, sub]) => `<li><a href="${h}" class="${t === act ? "active" : ""}">${t}${sub ? ' <svg width="9" height="6" viewBox="0 0 9 6" fill="none" stroke="currentColor"><path d="M1 1l3.5 3.5L8 1"/></svg>' : ""}</a>${sub ? `<div class="sub">${sub}</div>` : ""}</li>`).join("");
   const mob = menu.map(([t, h, sub]) => `<li><a href="${h}">${t}</a>${sub ? `<div class="sub">${sub}</div>` : ""}</li>`).join("");
   const dark = document.body.dataset.hero === "dark";
@@ -66,7 +65,7 @@ function footer() {
         <div><h6>Kurumsal</h6><ul>
           <li><a href="kurumsal.html#hakkimizda">Hakkımızda</a></li><li><a href="kurumsal.html#vizyon">Vizyonumuz</a></li>
           <li><a href="kurumsal.html#misyon">Misyonumuz</a></li><li><a href="projeler.html">Projelerimiz</a></li>
-          <li><a href="markalar.html">Markalar</a></li><li><a href="e-katalog.html">E-Katalog</a></li></ul></div>
+          <li><a href="markalar.html">Markalar</a></li></ul></div>
         <div><h6>Hizmetler</h6><ul>
           ${Object.entries(SERVICES).map(([k, s]) => `<li><a href="${svcUrl(k)}">${s.menu}</a></li>`).join("")}
           <li><a href="teklif.html">Teklif Oluştur</a></li></ul></div>
@@ -202,7 +201,7 @@ function pageService() {
   </section>
   ${k === "tedarik" ? `
   <section class="section bg-paper"><div class="container">
-    <div class="sec-head"><div><span class="eyebrow">Markalar & Katalog</span><h2 class="h-lg">Çalıştığımız markalar</h2></div><a class="link-arrow" href="e-katalog.html">E-Kataloğu incele ${arrow}</a></div>
+    <div class="sec-head"><div><span class="eyebrow">Markalar</span><h2 class="h-lg">Çalıştığımız markalar</h2></div><a class="link-arrow" href="markalar.html">Tüm markalar ${arrow}</a></div>
     <div class="brand-grid">${BRANDS.slice(0, 10).map(brandHTML).join("")}</div>
   </div></section>` : `
   <section class="section bg-paper"><div class="container">
