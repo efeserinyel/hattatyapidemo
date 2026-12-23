@@ -112,11 +112,11 @@
 window.renderPage = () => {
   const arr = '<svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="currentColor"><path d="M0 5h15M11 1l4 4-4 4"/></svg>';
 
-  /* Hero panelleri — Taahhüt = stok (Pexels #29014213); Tadilat = firmanın showroom videosu; Tedarik = stok (Pexels #41120483) */
+  /* Hero panelleri — Taahhüt = stok (Pexels #29014213); Tadilat = firmanın showroom videosu; Tedarik = stok (Pexels #6567877) */
   const media = {
     taahhut: ["assets/video/taahhut-stok.mp4", "assets/video/taahhut-stok.jpg"],
     tadilat: ["assets/video/showroom.mp4", "assets/video/showroom.jpg"],
-    tedarik: ["assets/video/tedarik-stok.mp4", "assets/video/tedarik-stok.jpg"],
+    tedarik: ["assets/video/tedarik-mermer.mp4", "assets/video/tedarik-mermer.jpg"],
   };
   document.getElementById("splitHero").insertAdjacentHTML("beforeend", Object.entries(SERVICES).map(([k, s], i) => `
     <div class="sh-panel">
