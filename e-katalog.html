@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Katalog | Hattat Yapı & Mimarlık</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="katalog" data-hero="light">
+
+<section class="page-hero"><div class="container">
+  <p class="crumbs"><a href="index.html">Anasayfa</a> / E-Katalog</p>
+  <span class="eyebrow">Marka Katalogları</span>
+  <h1 class="h-xl">E-<em class="serif">Katalog</em></h1>
+  <p class="lead">Çalıştığımız markaların ürün kataloglarını markaya veya ürün grubuna göre inceleyin.</p>
+</div></section>
+
+<section class="section" style="padding-top:30px"><div class="container">
+  <div class="seg kat-seg" id="katSeg"></div>
+  <div class="kat">
+    <aside class="side-list" id="katMarka"></aside>
+    <div id="katList"></div>
+  </div>
+</div></section>
+
+<div id="cta"></div>
+<script src="assets/js/data.js"></script>
+<script>window.renderPage = () => {
+  const seg = $("#katSeg"), yan = $("#katMarka"), list = $("#katList");
+  let marka = KATALOG_MARKALAR.includes(qs("m")) ? qs("m") : "", grup = "";
+  const ciz = () => {
+    const uygun = (k, m, c) => (!m || k.m === m) && (!c || k.c === c);
+    const gruplar = [...new Set(KATALOGLAR.filter((k) => uygun(k, marka, "")).map((k) => k.c))];
+    seg.innerHTML = ["", ...gruplar].map((c) => `<button data-c="${c}" class="${c === grup ? "on" : ""}">${c || "Tüm ürün grupları"}</button>`).join("");
+    yan.innerHTML = "<h5>Markalar</h5>" + ["", ...KATALOG_MARKALAR].map((m) => `<a href="${m ? katUrl(m) : "e-katalog.html"}" data-m="${m}" class="${m === marka ? "on" : ""}">${m || "Tüm markalar"}<span>${KATALOGLAR.filter((k) => uygun(k, m, "")).length}</span></a>`).join("");
+    list.innerHTML = KATALOG_MARKALAR.map((m) => [m, KATALOGLAR.filter((k) => k.m === m && uygun(k, marka, grup))]).filter(([, l]) => l.length).map(([m, l]) => `
+      <section class="kat-group"><header><h2 class="h-md">${m}</h2><span>${l.length} katalog</span></header>
+        <div class="kat-grid">${l.map((k) => `
+          <a class="kat-card" href="assets/katalog/${k.f}.pdf" target="_blank" rel="noopener">
+            <div class="cover"><img src="assets/katalog/${k.f}.jpg" alt="${m} ${k.t} katalog kapağı" loading="lazy"></div>
+            <div class="bd"><small>${k.c} · ${k.s} sayfa</small><h3>${k.t}</h3><span class="link-arrow">Kataloğu aç ${arrow}</span></div>
+          </a>`).join("")}</div></section>`).join("");
+  };
+  seg.onclick = (e) => { const b = e.target.closest("button"); if (b) { grup = b.dataset.c; ciz(); } };
+  yan.onclick = (e) => {
+    const a = e.target.closest("a"); if (!a) return;
+    e.preventDefault(); e.stopPropagation(); marka = a.dataset.m; grup = "";
+    history.replaceState(null, "", a.getAttribute("href")); ciz();
+  };
+  ciz();
+  $("#cta").outerHTML = ctaHTML();
+};</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

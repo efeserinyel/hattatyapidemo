@@ -266,6 +266,28 @@ em.serif{font-family:var(--serif);font-style:italic}
 .brand:hover img{opacity:1;transform:scale(1.04)}
 .brand.add{font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;border-style:dashed}
 
+/* E-katalog */
+.kat-seg{display:flex;justify-content:flex-start;margin-bottom:clamp(40px,5vw,64px)}
+.kat{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(40px,5vw,80px);align-items:start}
+.kat .side-list a{justify-content:space-between;color:var(--muted)}
+.kat .side-list a:hover,.kat .side-list a.on{color:var(--ink)}
+.kat-group{margin-bottom:clamp(56px,6vw,88px)}
+.kat-group:last-child{margin-bottom:0}
+.kat-group>header{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:28px}
+.kat-group>header span{color:var(--muted);font-size:14px}
+.kat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kat-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);transition:border-color .3s}
+.kat-card:hover{border-color:var(--muted)}
+.kat-card .cover{aspect-ratio:3/4;padding:22px;background:var(--sand);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kat-card .cover img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 18px 40px rgba(0,0,0,.45);transition:transform .6s var(--ease)}
+.kat-card:hover .cover img{transform:scale(1.025)}
+.kat-card .bd{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.kat-card small{font-size:12px;color:var(--muted)}
+.kat-card h3{font-size:21px;margin:8px 0 20px}
+.kat-card .link-arrow{margin-top:auto;align-self:flex-start;font-size:12px}
+@media(max-width:1180px){.kat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.kat{grid-template-columns:minmax(0,1fr)}.kat .side-list{display:flex;overflow-x:auto;gap:22px;border-bottom:1px solid var(--line)}.kat .side-list h5{display:none}.kat .side-list a,.kat .side-list a.on{white-space:nowrap;border-bottom:0;padding:16px 0}.kat-grid{gap:12px}.kat-card .cover{padding:12px}.kat-card .bd{padding:14px 14px 18px}.kat-card h3{font-size:17px;margin-bottom:16px}}
+
 /* Teklif sihirbazı */
 .wizard{background:var(--paper);padding:clamp(28px,4vw,64px);max-width:980px;margin:0 auto}
 .w-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:46px}

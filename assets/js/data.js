@@ -238,6 +238,36 @@ const brandHTML = (b) => BRAND_LOGOS[b]
   ? `<div class="brand" title="${b}"><img${BRAND_BOXED.includes(b) ? ' class="inv"' : ""} src="${BRAND_LOGOS[b]}" alt="${b}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createTextNode('${b}'))"></div>`
   : `<div class="brand">${b}</div>`;
 
+/* ---- E-Katalog: m = marka, t = ad, c = ürün grubu, f = assets/katalog/ içindeki dosya adı (.pdf + .jpg kapak), s = sayfa ---- */
+const KATALOGLAR = [
+  {m:"AGT", t:"Dekoratif Duvar Paneli ve Profil", c:"Duvar Paneli", f:"agt-dekoratif-duvar-paneli", s:30},
+  {m:"AGT", t:"Kapak Malzemeleri", c:"Kapak Malzemesi", f:"agt-kapak-malzemeleri", s:24},
+  {m:"AGT", t:"Supramat Panel", c:"Kapak Malzemesi", f:"agt-supramat", s:6},
+  {m:"AGT", t:"Parke Koleksiyonları", c:"Parke", f:"agt-parke", s:100},
+  {m:"AGT", t:"Süpürgelik", c:"Süpürgelik", f:"agt-supurgelik", s:6},
+  {m:"Artema", t:"Armatürler ve Duş Sistemleri", c:"Banyo ve Armatür", f:"artema-armatur-dus", s:73},
+  {m:"Artema", t:"Eviye Bataryaları", c:"Banyo ve Armatür", f:"artema-eviye-bataryalari", s:56},
+  {m:"Belenco", t:"Kuvars Yüzey Kaplamaları", c:"Tezgâh", f:"belenco-kuvars", s:31},
+  {m:"Coante", t:"Arteo The Prestige", c:"Tezgâh", f:"coante-arteo-prestige", s:133},
+  {m:"Coante", t:"Krearte Koleksiyonu", c:"Tezgâh", f:"coante-krearte", s:26},
+  {m:"Coante", t:"The Prestige", c:"Tezgâh", f:"coante-prestige", s:39},
+  {m:"Çamsan", t:"Parkelam Laminat Parke", c:"Parke", f:"camsan-parkelam", s:107},
+  {m:"Kastamonu Entegre", t:"Acrylic Panel", c:"Kapak Malzemesi", f:"kastamonu-akrilik-panel", s:37},
+  {m:"Kastamonu Entegre", t:"Glossmax", c:"Kapak Malzemesi", f:"kastamonu-glossmax", s:29},
+  {m:"Kastamonu Entegre", t:"GlossMax Pro", c:"Kapak Malzemesi", f:"kastamonu-glossmax-pro", s:24},
+  {m:"Kastamonu Entegre", t:"Mattplus", c:"Kapak Malzemesi", f:"kastamonu-mattplus", s:33},
+  {m:"Kastamonu Entegre", t:"Floorpan Laminat Parke", c:"Parke", f:"kastamonu-floorpan-parke", s:123},
+  {m:"Lamar Porselen", t:"Porselen Tezgâh", c:"Tezgâh", f:"lamar-porselen-tezgah", s:50},
+  {m:"VitrA", t:"Grid Banyo Mobilyaları", c:"Banyo ve Armatür", f:"vitra-grid-banyo", s:140},
+  {m:"Yıldız Entegre", t:"Lak Panel", c:"Kapak Malzemesi", f:"yildiz-lak-panel", s:84},
+  {m:"Yıldız Entegre", t:"Variodor Mono Lake Kapı 2026", c:"Kapı", f:"yildiz-variodor-mono", s:60},
+  {m:"Yıldız Entegre", t:"Variodor Kapı Koleksiyonu 2025", c:"Kapı", f:"yildiz-variodor-kapi-2025", s:120},
+  {m:"Yıldız Entegre", t:"VarioClic Concept Parke 2024", c:"Parke", f:"yildiz-varioclic-concept-2024", s:332},
+  {m:"Yurtbay Seramik", t:"Novelties · Cersaie 2026", c:"Seramik", f:"yurtbay-seramik", s:66},
+];
+const KATALOG_MARKALAR = [...new Set(KATALOGLAR.map((k) => k.m))];
+const katUrl = (m) => `e-katalog.html?m=${encodeURIComponent(m)}`;
+
 /* ---- Anasayfa: Neden Bizimle Çalışmalısınız (PDF bölüm 3) ---- */
 const WHY_HOME = [
   "10 Yılı Aşkın Sektörel Bilgi ve Tecrübe",
